@@ -1,6 +1,6 @@
-# 📚 Student Management System
+# Student Management System
 
-## Say Goodbye to Spreadsheets! 👋
+## Say Goodbye to Spreadsheets
 
 Managing student records shouldn't be a headache. Whether you're an educator, administrator, or school staff member, this **Student Management System** makes tracking student performance incredibly easy.
 
@@ -8,18 +8,18 @@ Think of it as your personal grade book that remembers everything, calculates ev
 
 ---
 
-## What Can You Do With This? 🎯
+## What Can You Do With This?
 
 Imagine you need to track marks for multiple students across different subjects. This system handles it all:
 
-- 📝 **Add & Manage Students** - Create new student profiles with their unique roll numbers
-- 📊 **Track Subject Marks** - Add as many subjects as needed and record individual marks for each
-- ✏️ **Update Anytime** - Change marks whenever you need to (maybe someone's retest went better!)
-- 🗑️ **Clean Up** - Remove subjects or entire student records when needed
-- 🔍 **Find in a Flash** - Search for any student and see their complete profile instantly
-- 📈 **Auto-Calculate Stats** - Total and average marks computed automatically (no manual math!)
-- 💾 **Never Lose Data** - Everything saves automatically, even after you close the app
-- 📋 **See the Big Picture** - View all students at once with a nicely formatted display
+- **Add & Manage Students** - Create new student profiles with their unique roll numbers
+- **Track Subject Marks** - Add as many subjects as needed and record individual marks for each
+- **Update Anytime** - Change marks whenever you need to (maybe someone's retest went better!)
+- **Clean Up** - Remove subjects or entire student records when needed
+- **Find in a Flash** - Search for any student and see their complete profile instantly
+- **Auto-Calculate Stats** - Total and average marks computed automatically (no manual math!)
+- **Never Lose Data** - Everything saves automatically, even after you close the app
+- **See the Big Picture** - View all students at once with a nicely formatted display
 
 ---
 
@@ -27,17 +27,17 @@ Imagine you need to track marks for multiple students across different subjects.
 
 | Feature | What It Does |
 |---------|-------------|
-| ✅ **Add Students** | Create new records with validation to prevent errors |
-| ✅ **Subject-wise Marks** | Add multiple subjects and track each one separately |
-| ✅ **Update Marks** | Change marks whenever needed (no starting over!) |
-| ✅ **Remove Subjects** | Delete specific subjects from a student's record |
-| ✅ **Delete Students** | Remove complete student records |
-| ✅ **Search Instantly** | Find any student by roll number in seconds |
-| ✅ **View All Records** | See everyone's performance at once |
-| ✅ **Smart Calculations** | Automatic total and average computation |
-| ✅ **Auto-Save Everything** | Your data is always backed up and protected |
+| **Add Students** | Create new records with validation to prevent errors |
+| **Subject-wise Marks** | Add multiple subjects and track each one separately |
+| **Update Marks** | Change marks whenever needed (no starting over!) |
+| **Remove Subjects** | Delete specific subjects from a student's record |
+| **Delete Students** | Remove complete student records |
+| **Search Instantly** | Find any student by roll number in seconds |
+| **View All Records** | See everyone's performance at once |
+| **Smart Calculations** | Automatic total and average computation |
+| **Auto-Save Everything** | Your data is always backed up and protected |
 
-## How It's Built 🏗️
+## How It's Built
 
 This isn't just thrown together—it's built with proper software architecture. Here's what powers it:
 
@@ -67,42 +67,42 @@ project1/                           # Your project folder
 
 ---
 
-## What You'll See 👀
+## What You'll See
 
 When you open the app, here's the layout you get:
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│   📝 STUDENT INFORMATION                                 │
+│   STUDENT INFORMATION                                   │
 │   Name: [Enter name]              Roll: [Enter number]  │
 ├─────────────────────────────────────────────────────────┤
-│   📊 SUBJECT MARKS                                       │
+│   SUBJECT MARKS                                         │
 │   Subject: [Math/English/etc]      Marks: [0-100]       │
 ├─────────────────────────────────────────────────────────┤
-│   ⚙️  OPERATIONS                                          │
+│   OPERATIONS                                            │
 │   [Add] [Update] [Remove] [Delete] [Search] [Display]  │
 ├─────────────────────────────────────────────────────────┤
-│   📋 RESULTS AREA                                        │
+│   RESULTS AREA                                          │
 │   (Shows success messages, student data, errors)        │
 └─────────────────────────────────────────────────────────┘
 ```
 
 Everything is color-coded and organized so you never get confused about what goes where.
 
-## Getting Started 🚀
+## Getting Started
 
 Don't worry, running this is super simple. Pick the method that works best for you:
 
-### ⭐ **Easiest Way: Use VS Code**
+### Easiest Way: Use VS Code
 Perfect if you already have VS Code open!
 
 1. Make sure you have **Extension Pack for Java** installed
 2. Open the `project1` folder
 3. Open `Main.java` 
 4. Hit the big **Run** button that appears at the top
-5. The app launches instantly! 🎉
+5. The app launches instantly!
 
-### 💻 **Command Line Method**
+### Command Line Method
 For those who like typing:
 
 ```powershell
@@ -111,7 +111,7 @@ javac Main.java    # Compile the code
 java Main          # Run it!
 ```
 
-### ⚡ **Quick Start: Pre-Compiled Version**
+### Quick Start: Pre-Compiled Version
 If someone already compiled it:
 
 ```powershell
@@ -123,19 +123,19 @@ That's it! The window opens and you're ready to go.
 
 ---
 
-## Using the App 📖
+## Using the App
 
 Don't know where to start? Here's a step-by-step walkthrough:
 
-### 1️⃣ **Add Your First Student**
+### Add Your First Student
 ```
 1. Type the student's name (Example: "Alice Kumar")
 2. Enter their roll number (Example: 101)
 3. Click "Add Student"
-4. See the message: ✓ "Student added successfully!"
+4. See the message: "Student added successfully!"
 ```
 
-### 2️⃣ **Record Their Marks**
+### Record Their Marks
 ```
 1. Enter their roll number (the one you just added)
 2. Type the subject name (Example: "Mathematics")
@@ -144,7 +144,7 @@ Don't know where to start? Here's a step-by-step walkthrough:
 5. Done! The marks are saved.
 ```
 
-### 3️⃣ **Made a Mistake?**
+### Made a Mistake?
 Need to fix marks? Easy:
 ```
 1. Enter the roll number
@@ -154,7 +154,7 @@ Need to fix marks? Easy:
 5. Your change is saved automatically
 ```
 
-### 4️⃣ **Remove a Subject**
+### Remove a Subject
 ```
 1. Enter roll number
 2. Enter the subject you want to remove
@@ -162,7 +162,7 @@ Need to fix marks? Easy:
 4. That subject disappears from the record
 ```
 
-### 5️⃣ **Find a Student**
+### Find a Student
 ```
 1. Enter the roll number you're looking for
 2. Click "Search Student"
@@ -173,7 +173,7 @@ Need to fix marks? Easy:
    - Their total and average (calculated automatically!)
 ```
 
-### 6️⃣ **See Everyone at Once**
+### See Everyone at Once
 ```
 Click "Display All" to see:
 - Every student in the system
@@ -182,7 +182,7 @@ Click "Display All" to see:
 Perfect for reviewing class performance!
 ```
 
-### 7️⃣ **Remove a Student**
+### Remove a Student
 ```
 1. Enter their roll number
 2. Click "Delete Student"
@@ -190,7 +190,7 @@ Perfect for reviewing class performance!
 (This can't be undone, so be sure!)
 ```
 
-### 8️⃣ **Start Fresh**
+### Start Fresh
 ```
 Click "Clear" to reset all fields
 Useful when you're done with one operation and moving to the next
@@ -198,22 +198,22 @@ Useful when you're done with one operation and moving to the next
 
 ---
 
-## Smart Validation 🛡️
+## Smart Validation
 
 The app watches out for common mistakes so you don't have to worry:
 
 | What You Enter | Rule | If You Break It |
 |---|---|---|
-| **Student Name** | Can't be blank | ❌ "Name cannot be empty" |
-| **Roll Number** | Must be a positive number (1, 2, 3...) and unique | ❌ "Roll number must be positive" or "Already exists" |
-| **Subject Name** | Can't be blank | ❌ "Subject name cannot be empty" |
-| **Marks** | Must be 0-100 | ❌ "Marks must be between 0 and 100" |
+| **Student Name** | Can't be blank | "Name cannot be empty" |
+| **Roll Number** | Must be a positive number (1, 2, 3...) and unique | "Roll number must be positive" or "Already exists" |
+| **Subject Name** | Can't be blank | "Subject name cannot be empty" |
+| **Marks** | Must be 0-100 | "Marks must be between 0 and 100" |
 
 **Why this matters**: You'll never accidentally save bad data. If something's wrong, the app tells you exactly what to fix.
 
 ---
 
-## Auto-Calculations ✨
+## Auto-Calculations
 
 The best part? **You don't have to do the math!**
 
@@ -233,21 +233,21 @@ Every time you add, update, or remove a mark, these recalculate instantly. No ma
 
 ---
 
-## Your Data is Safe 💾
+## Your Data is Safe
 
 Everything you enter is automatically saved to a file called `students.dat`. 
 
 **What this means for you:**
-- ✓ Close the app? Your data stays safe
-- ✓ Computer crashes? No problem—data is already saved
-- ✓ Come back tomorrow? Everything's still there
-- ✓ No internet needed—everything works offline
+- Close the app? Your data stays safe
+- Computer crashes? No problem—data is already saved
+- Come back tomorrow? Everything's still there
+- No internet needed—everything works offline
 
 The data is stored in a special binary format, which is basically a snapshot of your information. It's fast, secure, and reliable.
 
 ---
 
-## Example: A Day in the Life 📋
+## Example: A Day in the Life
 
 Here's what a typical workflow might look like:
 
@@ -273,12 +273,12 @@ Afternoon:
 End of Day:
   → Click "Display All" for a final report
   → App saves everything
-  → Go home, come back tomorrow—data is still there! ✓
+  → Go home, come back tomorrow—data is still there!
 ```
 
 ---
 
-## What You Need to Run This 💻
+## What You Need to Run This
 
 Pretty minimal, honestly:
 - **Java 8 or newer** - [Download it here](https://www.oracle.com/java/technologies/downloads/)
@@ -289,7 +289,7 @@ That's it! No databases to set up, no complex configurations. Just Java and you'
 
 ---
 
-## Troubleshooting 🔧
+## Troubleshooting
 
 ### "The app won't start"
 **Try this:**
@@ -317,7 +317,7 @@ That's it! No databases to set up, no complex configurations. Just Java and you'
 
 ---
 
-## Want to Learn More? 📚
+## Want to Learn More?
 
 Check out the `WORKING_GUIDE.md` file for:
 - Deep dive into how the app works
@@ -327,7 +327,7 @@ Check out the `WORKING_GUIDE.md` file for:
 
 ---
 
-## Contributing & Feedback 🤝
+## Contributing & Feedback
 
 Have ideas to make this better? Found a bug? Want to add features?
 - Fork the repository
@@ -337,7 +337,7 @@ Have ideas to make this better? Found a bug? Want to add features?
 
 ---
 
-## Acknowledgments 🙏
+## Acknowledgments
 
 Built with:
 - **Java** - The programming language
@@ -371,13 +371,13 @@ This project is open for learning and educational use. Feel free to study it, mo
 
 ---
 
-## Final Thoughts 💭
+## Final Thoughts
 
 This Student Management System is proof that you don't need complex tools to solve real problems. It's simple, elegant, and gets the job done.
 
 Whether you're using it to manage actual students or learning how to build desktop applications, we hope you find it useful!
 
-**Happy managing!** 🎓✨
+**Happy managing!**
 
 ---
 
